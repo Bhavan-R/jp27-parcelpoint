@@ -1,0 +1,20 @@
+# Database credentials
+db.properties
+
+# Java compiled files
+*.class
+
+# Log files
+*.log
+
+# Java build folders
+target/
+out/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

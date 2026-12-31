@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/parcelpoint_db
+db.user=root
+db.password=Bhavan@2007
