@@ -30,3 +30,14 @@ Thumbs.db
 # Java crash logs
 hs_err_pid*
 replay_pid*
+
+# Maven
+target/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
